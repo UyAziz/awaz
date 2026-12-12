@@ -1,0 +1,6 @@
+{
+  "name": "UyghurAI دەرىس",
+  "description": "شەرقىي تۈركىستانلىقلار ئۈچۈن نۆل ئىز قوغلايدىغان، %100 تورسىز نەخ مەيدان ئاۋازلىق دەرىس خاتىرىلەش، تېكىستكە ئايلاندۇرۇش ۋە خۇلاسىلەش قۇرالى (UyghurAI).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

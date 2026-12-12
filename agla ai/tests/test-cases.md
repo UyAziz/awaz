@@ -1,0 +1,19 @@
+# تەپسىلىي تېست كېيسلىرى (Test Cases) — UyghurAI دەرىس (v1.0.0)
+
+| ID | تۈرى | تېست مەقسىتى | ئالدىنقى شەرت | باسقۇچلار | كۈتۈلگەن نەتىجە |
+|---|---|---|---|---|---|
+| **TC-UNIT-01** | Unit | ئۇيغۇرچە دەرىس تېكىستىنى تورسىز خۇلاسىلەش | تورسىز مۇھىت | كۆپ جۈملىلىك ئۇيغۇرچە تېكىستنى `OfflineSummarizer.analyze()` غا بېرىش | بوش بولمىغان خۇلاسە، 2-5 دانە مۇھىم نۇقتا، ياردەمچى سۆزسىز ئاچقۇچلۇق ئاتالغۇلار قايتىدۇ. |
+| **TC-UNIT-02** | Unit | بوش تېكىست (پەقەت ئاۋاز) ھالىتىنى بىر تەرەپ قىلىش | تورسىز مۇھىت | بوش تېكىست ۋە `durationSeconds=125` بىلەن چاقىرىش | ئۆچۈپ قالماي ئۇيغۇرچە چۈشىنىشلىك ئۇچۇر ۋە `02:05` ۋاقىت قايتىدۇ. |
+| **TC-UNIT-03** | Unit | Markdown ۋە Text چىقىرىش ئۆلچىمى | `LectureRecord` تەييار | `MarkdownExporter.toMarkdown()` ۋە `toPlainText()` نى چاقىرىش | ماۋزۇ، 2 ھەرپ بوشلۇق (`\u2003\u2003`)، مۇھىم نۇقتا ۋە UyghurAI ئىمزاسى بولىدۇ. |
+| **TC-UNIT-04** | Unit | JSON زاپاسلاش ۋە ئەسلىگە كەلتۈرۈش (Roundtrip) | دەرىس تىزىملىكى | `exportBackupJson()` → `importBackupJson()` ئىجرا قىلىش | بارلىق دەرىسلەر بىر ھەرپمۇ يوقالماي ئەسلىگە كېلىدۇ؛ بۇزۇق JSON دا `isFailure` قايتىدۇ. |
+| **TC-PERF-01** | Performance | چوڭ دەرىس تېكىستىنى خۇلاسىلەش سۈرئىتى | 400 جۈملىلىك تېكىست | `OfflineSummarizer.analyze()` نىڭ ئىجرا ۋاقتىنى ئۆلچەش | 250ms ئىچىدە تاماملىنىدۇ. |
+| **TC-INT-01** | Integration | Room SQLite CRUD ۋە تولۇق تېكىست ئىزدەش | In-memory Room DB | قوشۇش → ئىزدەش → يېڭىلاش → ئۆچۈرۈش → پاكىز ئۆچۈرۈش | بارلىق SQL مەشغۇلاتلىرى توغرا نەتىجە قايتۇرىدۇ ۋە Wipe تىن كېيىن جەدۋەل بوش بولىدۇ. |
+| **TC-SEC-01** | Security | خىتاي API / SDK / AI مودېللىرىنى ستاتىك تەكشۈرۈش | پۈتۈن مەنبە كودى | `app/src/main` ۋە `app/build.gradle.kts` نى سىكانىرلاش | Baidu, Tencent, Aliyun, ByteDance, Huawei, DeepSeek, Qwen, GLM, Moonshot, MiniMax نۆل قېتىم تېپىلىدۇ. |
+| **TC-SEC-02** | Security | نۆل ئىز قوغلاش (Zero Telemetry) تەكشۈرۈشى | پۈتۈن مەنبە كودى | Firebase Analytics، Google Analytics، Sentry، Crashlytics ئىزدەش | ئاكتىپ كود ۋە بېقىنىشچانلىقلاردا نۆل قېتىم تېپىلىدۇ. |
+| **TC-SEC-03** | Security | ئەڭ ئاز ئىجازەت (Least Privilege) تەكشۈرۈشى | `AndroidManifest.xml` | ئىجازەتلەرنى ئوقۇپ تەكشۈرۈش | GPS/Location، Camera، Contacts، Read/Write External Storage قەتئىي يوق؛ `usesCleartextTraffic="false"` بار. |
+| **TC-SEC-04** | Security | تور ئاق تىزىملىكى ۋە شىفىرلاش/خاتىرە سۈزگۈچى | `LocalCryptoManager` & `LocalSecureLogger` | رۇخسەتلىك/چەكلەنگەن URL سىناش، شىفىرلاش/ئېچىش، ئاچقۇچ سۈزۈش | پەقەت `api.openai.com` ۋە `generativelanguage.googleapis.com` رۇخسەت قىلىنىدۇ؛ API ئاچقۇچلىرى `[REDACTED]` بولىدۇ. |
+| **TC-LOC-01** | Localization | ئۇيغۇرچە بايلىق، RTL ۋە فونت تەكشۈرۈشى | Robolectric Context | `app_name`، `wisdom_quote`، يەرلىك فونت ۋە RTL تەكشۈرۈش | `app_name == "UyghurAI دەرىس"`، فونت بايلىقلىرى مەۋجۇت، `supportsRtl` ئوچۇق. |
+| **TC-E2E-01** | E2E / UAT | ئەپ قوزغىلىش → تېكىست خۇلاسىلەش → تەپسىلات → تەڭشەك | Compose + Robolectric | UI دا تېكىست يېزىپ خۇلاسىلەش، ئارخىپ ۋە تەڭشەكلەرگە ئۆتۈش، «ھەققىدە» كۆزنىكىنى ئېچىش | خۇلاسە، مۇھىم نۇقتا ۋە ئاتالغۇلار كۆرۈنىدۇ؛ تېما ئالمىشىدۇ؛ ھېچقانداق خاتالىق يوق. |
+| **TC-UNIT-05** | Unit | باش تاختا KPI، 7 كۈنلۈك گرافىك، ئىزچىللىق ۋە تېما نىسبىتى | دەرىس تىزىملىكى | `DashboardMetricsCalculator.calculate()` نى چاقىرىش | دەرىس سانى، مىنۇت، مۇھىم نۇقتا، ئىزچىللىق كۈنى ۋە 7 كۈنلۈك ساندىق توغرا ھېسابلىنىدۇ. |
+| **TC-UNIT-06** | Unit / UI Theme | 6 خىل تاللىغىلى بولىدىغان ئۇسلۇب ۋە كۈندۈز دېفالتى | `UiStylePreset` | بارلىق 6 ئۇسلۇبنىڭ ئۇيغۇرچە نامى ۋە رەڭ تاختىسىنى تەكشۈرۈش | سۈكۈتتىكى تېما `LIGHT` + `CLAY_SLATE`؛ ھەربىر ئۇسلۇبنىڭ 4 رەڭ ئۈلگىسى مەۋجۇت. |
+| **TC-UI-07** | UI Architecture | ئۇسلۇب تاللاشنىڭ پەقەت تەڭشەك بېتىدە بولۇشى ۋە باش بەتنىڭ پاكىزلىقى | `RecordScreen` & `SettingsScreen` | باش بەت ۋە تەڭشەك كودىنى تەكشۈرۈش | باش بەتتە ئۇسلۇب تاللىغۇچ يوق ۋە 3D باش رەسىم بار؛ تەڭشەك بېتىدە 6 خىل ئۇسلۇب گالېرېيەسى بار. |

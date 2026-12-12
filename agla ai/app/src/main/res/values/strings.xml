@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">UyghurAI دەرىس</string>
+    <string name="app_subtitle">نەخ مەيدان دەرىس خاتىرىلەش ۋە خۇلاسىلەش قۇرالى</string>
+    <string name="org_brand">UyghurAI گۇرۇپپىسى</string>
+    <string name="org_tagline">شەرقىي تۈركىستانلىقلار ئۈچۈن پاكىز، بىخەتەر ۋە تورسىز قۇرال</string>
+    <string name="brand_angla">ئاڭلا</string>
+    <string name="brand_angla_subtitle">ئەقلىي دەرىس ۋە لېكسىيە خاتىرىلىگۈچ</string>
+    <string name="brand_angla_logo_desc">ئاڭلا ماركىسىنىڭ 3D لوگو بەلگىسى</string>
+
+    <!-- Navigation -->
+    <string name="nav_record">ئۈنگە ئېلىش</string>
+    <string name="nav_archive">ئارخىپ</string>
+    <string name="nav_settings">تەڭشەكلەر</string>
+
+    <!-- Recording Screen -->
+    <string name="record_title">نەخ مەيدان دەرىس</string>
+    <string name="record_start">ئۈنگە ئېلىش</string>
+    <string name="record_pause">ۋاقىتلىق توختىتىش</string>
+    <string name="record_resume">داۋاملاشتۇرۇش</string>
+    <string name="record_stop_save">تاماملاش ۋە خۇلاسىلەش</string>
+    <string name="record_status_idle">دەرىس ئاڭلاشقا تەييار</string>
+    <string name="record_status_live">ئارقا سۇپىدا ئۈزۈلمەي ئۈنگە ئېلىنماقتا</string>
+    <string name="record_status_paused">ۋاقىتلىق توختىتىلدى</string>
+    <string name="record_status_analyzing">خۇلاسە ۋە مۇھىم نۇقتىلار چىقىرىلماقتا…</string>
+    <string name="record_topic_label">دەرىس تېمىسى</string>
+    <string name="record_topic_placeholder">مەسىلەن: تارىخ، پەن، تىلشۇناسلىق…</string>
+    <string name="record_title_label">دەرىس ماۋزۇسى (ئىختىيارىي)</string>
+    <string name="record_title_placeholder">دەرىس ماۋزۇسىنى يېزىڭ…</string>
+    <string name="record_live_notes_label">دەرىس تېكىستى / جانلىق خاتىرە</string>
+    <string name="record_live_notes_placeholder">نۇتۇق ئاۋازىدىن ئېلىنغان ياكى ئۆزىڭىز قوشقان دەرىس مەزمۇنى بۇ يەردە كۆرۈنىدۇ…</string>
+    <string name="record_dictation_toggle">جانلىق نۇتۇق تونۇش</string>
+    <string name="record_background_badge">ئېكران ئۆچسىمۇ ئۈزۈلمەيدۇ</string>
+    <string name="record_offline_badge" formatted="false">%100 تورسىز ۋە مەخپىي</string>
+    <string name="record_permission_required">ئاۋاز ئېلىش ئۈچۈن پەقەت مىكروفون ئىجازىتى زۆرۈر. باشقا ھېچقانداق ئىجازەت تەلەپ قىلىنمايدۇ.</string>
+    <string name="record_permission_grant">مىكروفونغا رۇخسەت بېرىش</string>
+    <string name="record_analyze_text_only">تېكىستتىن دەرھال خۇلاسىلەش</string>
+
+    <!-- Archive Screen -->
+    <string name="archive_title">دەرىس ئارخىپى</string>
+    <string name="archive_search_hint">ماۋزۇ، تېما ياكى مەزمۇن ئىزدەش…</string>
+    <string name="archive_all_topics">ھەممىسى</string>
+    <string name="archive_empty_title">تېخى خاتىرىلەنگەن دەرىس يوق</string>
+    <string name="archive_empty_body">«ئۈنگە ئېلىش» بېتىگە ئۆتۈپ تۇنجى دەرىسىڭىزنى باشلاڭ. بارلىق خاتىرىلىرىڭىز پەقەت ئۆز تېلېفونىڭىزدا بىخەتەر ساقلىنىدۇ.</string>
+    <string name="archive_count_format">%1$d دانە دەرىس</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_back">ئارقىغا قايتىش</string>
+    <string name="detail_section_summary">قىسقىچە خۇلاسە</string>
+    <string name="detail_section_key_points">مۇھىم نۇقتىلار</string>
+    <string name="detail_section_keywords">ئاچقۇچلۇق ئاتالغۇلار</string>
+    <string name="detail_section_transcript">تولۇق دەرىس تېكىستى</string>
+    <string name="detail_export_md">Markdown چىقىرىش</string>
+    <string name="detail_export_txt">تېكىست چىقىرىش</string>
+    <string name="detail_share">ھەمبەھىرلەش</string>
+    <string name="detail_reanalyze">قايتا خۇلاسىلەش</string>
+    <string name="detail_delete">ئۆچۈرۈش</string>
+    <string name="detail_audio_play">ئاۋازنى قويۇش</string>
+    <string name="detail_audio_pause">توختىتىش</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">تەڭشەكلەر ۋە مەخپىيەتلىك</string>
+    <string name="settings_theme_section">كۆرۈنۈش ئۇسلۇبى</string>
+    <string name="settings_theme_light">كۈندۈز نۇسخىسى (سۈكۈتتىكى)</string>
+    <string name="settings_theme_dark">كېچە نۇسخىسى</string>
+    <string name="settings_theme_system">سىستېمىغا ئەگىشىش</string>
+    <string name="settings_engine_section">تېكىستكە ئايلاندۇرۇش ۋە خۇلاسىلەش ماتورى</string>
+    <string name="settings_engine_offline" formatted="false">يەرلىك تورسىز ماتور (%100 مەخپىي)</string>
+    <string name="settings_engine_openai">شەخسىي OpenAI API (Whisper + GPT)</string>
+    <string name="settings_engine_gemini">شەخسىي Google Gemini API</string>
+    <string name="settings_api_key_label">شەخسىي API ئاچقۇچىڭىز</string>
+    <string name="settings_api_key_hint">ئاچقۇچ Android Keystore AES-256 بىلەن يەرلىك شىفىرلىنىدۇ</string>
+    <string name="settings_api_key_save">ئاچقۇچنى بىخەتەر ساقلاش</string>
+    <string name="settings_api_key_clear">ئاچقۇچنى ئۆچۈرۈش</string>
+    <string name="settings_data_section">سانلىق مەلۇمات ئىگىلىك ھوقۇقى</string>
+    <string name="settings_export_json">پۈتۈن ئارخىپنى JSON زاپاسلاش</string>
+    <string name="settings_import_json">JSON زاپاسنى ئەسلىگە كەلتۈرۈش</string>
+    <string name="settings_clean_wipe">بارلىق سانلىق مەلۇماتنى پاكىز ئۆچۈرۈش</string>
+    <string name="settings_privacy_section">مەخپىيەتلىك ۋە بىخەتەرلىك كاپالىتى</string>
+    <string name="settings_about_button">UyghurAI دەرىس ھەققىدە</string>
+
+    <!-- Cultural Wisdom (Kutadgu Bilig) -->
+    <string name="wisdom_quote">«بىلىم بىلەن كىشى ئۇلۇغ بولۇر، ئەقىل بىلەن ئىش راۋان بولۇر.»</string>
+    <string name="wisdom_source">— يۈسۈپ خاس ھاجىپ، «قۇتادغۇبىلىك»</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">دەرىس ئۈنگە ئېلىش</string>
+    <string name="notif_recording_title">UyghurAI دەرىس — ئۈنگە ئېلىنماقتا</string>
+    <string name="notif_recording_text">ئاۋاز تېلېفونىڭىزدا يەرلىك ۋە مەخپىي ساقلانماقتا</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="action_cancel">بىكار قىلىش</string>
+    <string name="action_confirm">جەزملەشتۈرۈش</string>
+    <string name="action_close">تاقاش</string>
+    <string name="wipe_confirm_title">بارلىق دەرىسلەرنى ئۆچۈرەمسىز؟</string>
+    <string name="wipe_confirm_body">بارلىق ئاۋاز ھۆججەتلىرى، خۇلاسىلەر، يەرلىك خاتىرىلەر ۋە ساقلانغان API ئاچقۇچلىرى تېلېفوندىن پۈتۈنلەي ۋە پاكىز ئۆچۈرۈلىدۇ.</string>
+    <string name="footer_text" formatted="false">UyghurAI گۇرۇپپىسى • v1.0.0 • نۆل ئىز قوغلاش • %100 يەرلىك</string>
+</resources>
